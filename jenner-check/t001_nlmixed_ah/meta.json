@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nlmixed_ah",
+  "source_file": "CR=0.26/code/AH.sas",
+  "source_blob_sha": "0df0d67c8169887922164406cb41e172a9d291f8",
+  "source_commit": "b97b45da4d9e52a27adfa9f83e4fc71ee739746a",
+  "notes": "Estimates the paper's mixture proportional hazards cure model with latent variables via PROC NLMIXED (2 random effects, 25 parameters incl. bounds), preceded by the PROC CAPABILITY / merge / array pipeline that builds the p1-p5 and L1-L5 piecewise-hazard indicators. Data sampled from CR=0.26/data/Coxlatent1.csv (first 15 of 1000 rows, mixed delta=0/1). Path/libname swapped to WORK, proc import replaced with inline datalines (runner ships script text only), the three invalid '%mend();' statements corrected to '%mend <name>;', and NLMIXED's qpoints/optimization options tuned (qpoints=1, noad, maxiter=10, maxfunc=100) so the run converges inside the anonymous tier's 30s budget. Model equations, PARMS, and BOUNDS statements are unchanged."
+}

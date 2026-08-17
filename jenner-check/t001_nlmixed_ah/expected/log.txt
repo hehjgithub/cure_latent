@@ -1,0 +1,124 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.Coxlatent1
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote work.Coxlatent1 (15 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.one
+
+
+NOTE: Read 15 rows from work.Coxlatent1.
+NOTE: Wrote work.one (9 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CAPABILITY
+NOTE: PROC CAPABILITY statement used.
+NOTE: DATA work.quant_death
+
+
+NOTE: Read 1 rows from work.quant_death.
+NOTE: Wrote work.quant_death (1 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Coxlatent1
+
+
+NOTE: Read 15 rows from work.Coxlatent1.
+NOTE: Wrote work.Coxlatent1 (15 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Coxlatent1
+
+NOTE: Stream 1 processed 15 rows, max BY-group size: 15 (O(1) memory verified)
+NOTE: Stream 2 processed 1 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote work.Coxlatent1 (15 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.Coxlatent1
+
+
+NOTE: Read 15 rows from work.Coxlatent1.
+NOTE: Wrote work.Coxlatent1 (15 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC NLMIXED data=work.Coxlatent1
+
+NOTE: Using nlmixed_renderer.py wrapper
+NOTE: Wrote NLMIXED dataset: work.test1 (25 rows)
+NOTE: Wrote NLMIXED dataset: work.cov (25 rows)
+NOTE: PROC NLMIXED completed.
+NOTE: DATA work.one1
+
+
+NOTE: Read 0 rows from _null_.
+NOTE: Wrote work.one1 (0 rows, 0 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.one1
+
+
+NOTE: Read 0 rows from work.one1.
+NOTE: Read 25 rows from work.test1.
+NOTE: Wrote work.one1 (25 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.cov1
+
+
+NOTE: Read 25 rows from work.cov.
+NOTE: Wrote work.cov1 (25 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.estall
+
+
+NOTE: Read 0 rows from _null_.
+NOTE: Wrote work.estall (0 rows, 0 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.hesall
+
+
+NOTE: Read 0 rows from _null_.
+NOTE: Wrote work.hesall (0 rows, 0 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.estall
+
+
+NOTE: Read 0 rows from work.estall.
+NOTE: Read 25 rows from work.one1.
+NOTE: Wrote work.estall (25 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.hesall
+
+
+NOTE: Read 0 rows from work.hesall.
+NOTE: Read 25 rows from work.cov1.
+NOTE: Wrote work.hesall (25 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.estall
+
+NOTE: PROC PRINT completed: 25 observations printed, 2 variables
+NOTE: PROC PRINT data=work.hesall
+
+NOTE: PROC PRINT completed: 25 observations printed, 14 variables
